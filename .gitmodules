@@ -30,3 +30,7 @@
 	path = fileFlags
 	url = https://github.com/CCTB-UW/fileFlags.git
 	branch = main
+[submodule "challengeSeries"]
+	path = challengeSeries
+	url = https://github.com/CCTB-UW/challengeSeries.git
+	branch = main
