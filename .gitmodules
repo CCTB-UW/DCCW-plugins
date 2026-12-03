@@ -34,3 +34,7 @@
 	path = challengeSeries
 	url = https://github.com/CCTB-UW/challengeSeries.git
 	branch = main
+[submodule "mathjaxRender"]
+	path = mathjaxRender
+	url = https://github.com/CCTB-UW/mathjaxRender
+	branch = main
